@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "ShopReel",
+    "slug": "shopreels",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.shopreel.app"
+    }
+  }
+}
